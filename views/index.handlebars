@@ -1,0 +1,11 @@
+<h1>Personagens</h1>
+<ul>
+  {{#each characters}}
+    <li>
+      <h3>{{name}}</h3>
+      <img src="{{image}}" alt="{{name}}" width="150">
+      <p>Status: {{status}} | Espécie: {{species}}</p>
+      <a href="/episodio/{{id}}">Ver episódios</a>
+    </li>
+  {{/each}}
+</ul>
